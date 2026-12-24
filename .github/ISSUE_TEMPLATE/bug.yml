@@ -1,0 +1,32 @@
+name: Bug / Defeito
+description: Something went wrong in the game / Algo deu errado no jogo
+labels: [bug]
+body:
+  - type: input
+    id: emulator
+    attributes:
+      label: Emulator and core / Emulador e núcleo
+      placeholder: RetroArch, Genesis Plus GX Wide
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: Stage / Fase
+      placeholder: Stage 3, on the bike / fase 3, na moto
+    validations:
+      required: true
+  - type: dropdown
+    id: core
+    attributes:
+      label: Core / Núcleo
+      options: ["Genesis Plus GX Wide", "Genesis Plus GX", "Other / Outro"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: A photo or a savestate helps. / Uma foto ou um savestate ajuda.
+    validations:
+      required: true
